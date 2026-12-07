@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate Check – Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1f2430; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 32px; }
+  .muted { color: #667; font-size: 14px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #d6dae3; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f2f4f8; }
+  a { color: #3a55d6; }
+</style>
+</head>
+<body>
+<h1>Rate Check – Privacy Policy</h1>
+<p class="muted">Last updated: December 7, 2026 · <a href="./">Rate Check home</a></p>
+
+<p>Rate Check is a Chrome extension for truck dispatchers. It reads rate confirmations and BOL photos, and adds rate, mileage, route, weather and broker-contact tools to DAT One and Google Maps. This page explains what data it handles and where that data goes.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>Rate Check has no server of its own. We (the developer) do not receive, store or see your data.</li>
+  <li>Your settings, broker notes and cached results are stored only in your own Chrome browser (<code>chrome.storage</code>).</li>
+  <li>Data leaves your browser only to perform a feature you use, and only to the service that performs it (listed below).</li>
+  <li>Your data is not sold, not used for advertising, and not used to determine creditworthiness or for lending.</li>
+</ul>
+
+<h2>Google account and Gmail</h2>
+<p>If you choose <strong>Sign in with Google</strong>, Rate Check asks for these permissions:</p>
+<ul>
+  <li><code>gmail.send</code> – to send the load inquiry email you trigger by clicking the email icon next to a broker's contact on DAT. Rate Check cannot read, search, modify or delete your mail with this permission.</li>
+  <li><code>openid</code> and <code>email</code> – only to show which Google account is connected.</li>
+</ul>
+<p>The access token stays in your browser's session storage and is used only to call the Gmail API from your browser. Emails are sent from your own address and appear in your own Sent folder. You can disconnect at any time in Rate Check settings, or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<p>Without signing in, Rate Check can instead open a pre-filled Gmail compose page in a background tab and press Send for you; this uses the Gmail session already open in your browser and sends nothing to us.</p>
+<p>On Gmail pages, Rate Check adds "Check with Rate Check" buttons next to attachments. A file is opened only when you click that button, and it is processed in your browser like a file you dropped in yourself.</p>
+<p>Rate Check's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Where data goes, by feature</h2>
+<table>
+  <tr><th>Feature</th><th>Data sent</th><th>Sent to</th></tr>
+  <tr><td>Reading text PDFs and scans</td><td>Nothing – read on your computer (PDF.js, Tesseract)</td><td>—</td></tr>
+  <tr><td>AI reading of hard scans and BOL handwriting (optional, only with your own API key)</td><td>Page images or text of the rate con / BOL</td><td>The AI provider you choose: Groq, Google Gemini or Anthropic</td></tr>
+  <tr><td>Broker inquiry email</td><td>Recipient, subject and body of the email</td><td>Google (Gmail)</td></tr>
+  <tr><td>Email open notice (optional, off unless you set it up)</td><td>A random id per email; a 1×1 image in the email lets your own Google Apps Script record when it is opened</td><td>Your own Google Apps Script</td></tr>
+  <tr><td>Route weather</td><td>City names and coordinates along the route</td><td>Open-Meteo, US National Weather Service, OSRM (OpenStreetMap routing)</td></tr>
+  <tr><td>Maps, routes and facility star ratings</td><td>Addresses and facility names</td><td>Google Maps</td></tr>
+  <tr><td>Broker call button</td><td>The broker's phone number</td><td>The RingCentral app on your computer</td></tr>
+  <tr><td>DAT One tools</td><td>Nothing – load data shown on DAT is read in your browser</td><td>—</td></tr>
+</table>
+<p>Each of these services handles the data under its own privacy policy. API keys you enter are stored only in your browser and sent only to the provider they belong to.</p>
+
+<h2>Data retention and deletion</h2>
+<p>All Rate Check data lives in your browser. Removing the extension, or clearing its data, deletes it. Cached facility ratings expire after 30 days and weather after 20 minutes.</p>
+
+<h2>Children</h2>
+<p>Rate Check is a business tool and is not directed to children under 13.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="https://github.com/ioxxc">github.com/ioxxc</a></p>
+</body>
+</html>
